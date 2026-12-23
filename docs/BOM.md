@@ -9,7 +9,8 @@ Prices were current when this list was written and change often. Check the listi
 
 ## Also needed
 
-- **Power.** A 5 V USB supply can run the panel at low brightness. For full brightness, use a separate 5 V supply rated at 4 A or more for the panel, and add a 1000 to 2200 µF capacitor across the 5 V and GND pins at the panel.
+- **Power supply.** Geekworm 20 W, 5 V, 4 A USB-C power supply for Raspberry Pi 4 Model B, about $9.99 from Amazon: https://a.co/d/05G3ACaH. One supply powers the Matrix Portal S3 by USB-C, and the panel's power harness connects to the power output screw posts on the Matrix Portal S3 board.
+- **Capacitor (optional, not yet verified).** A 1000 to 2200 µF capacitor across 5 V and GND at the panel may reduce flicker or brownouts at high brightness. This has not been tested on the unit yet. Add one only if your testing shows a need.
 - **Wi-Fi.** A 2.4 GHz network. The Matrix Portal S3 does not connect to 5 GHz-only networks.
-- **Enclosure.** Printed parts from the `3d` folder. Use an M3 screw kit and 1.75 mm filament for the dowel pins (see the case instructions in the 3D files).
+- **Enclosure.** Printed parts from the `3d` folder. Use M3 screws and 1.75 mm filament for the dowel pins. The case was modeled for the Matrix Portal M4 footprint, so check the fit with the S3 board before printing.
 - **Filament.** PLA or PETG. The case prints with 0.28 mm layers, 2 walls, and 15 % infill, with no supports.

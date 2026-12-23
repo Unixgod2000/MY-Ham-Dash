@@ -14,7 +14,7 @@ See [docs/BOM.md](docs/BOM.md) for the parts list, power notes, and links. The e
 
 - Adafruit Matrix Portal S3
 - 64 x 32 HUB75 RGB LED panel (P4 256 x 128 mm)
-- USB power supply, 5 V, plus a separate 4 A supply for full brightness
+- Geekworm 20 W, 5 V, 4 A USB-C power supply (see the BOM)
 
 ## User manual
 
@@ -25,6 +25,10 @@ The full manual, with every setting and screen, is in [docs/USER_MANUAL.md](docs
 1. Install CircuitPython on the Matrix Portal S3 (a recent 9.x or 10.x build) and the libraries the code imports: `adafruit_requests`, `adafruit_ntp`, `adafruit_bitmap_font`, `adafruit_display_text`, and `adafruit_connection_manager`. Library names and versions can change, so check the current Adafruit documentation.
 2. Copy `code.py`, `webcfg.py`, `land.py`, the `fonts` folder, and `settings.toml` to the CIRCUITPY drive.
 3. Optional: copy `secrets.example.py` to `secrets.py` and fill in the values. Otherwise the board starts without Wi-Fi and shows the setup screen. Edit `secrets.py` on the drive and reset the board.
+
+## Updating
+
+See the Updating the software section of [docs/USER_MANUAL.md](docs/USER_MANUAL.md). It explains how to copy new code to the board without losing your settings.
 
 ## First-time setup
 
@@ -111,6 +115,7 @@ Everything below is set on the web page. Values in the examples are placeholders
 
 - `fonts/Spleen8x16.bdf`: Spleen by Frederic Cambus, BSD 2-Clause license. Used for the splash text and larger headings.
 - `fonts/MatrixLight6.bdf`: from Matrix-Fonts by Trip5 (Conventional Chaos), CC-BY. The "4" glyph has been modified from the original.
+- Land map: derived from a Wikipedia world map and pixelized for this project. Check the license of the source image and credit it as its license requires.
 - Data sources: hamqsl.com (solar and band data), NOAA Space Weather Prediction Center (Kp index), wheretheiss.at (ISS position), N2YO (ISS passes), and the US National Weather Service API (forecast and alerts).
 
 ## License
