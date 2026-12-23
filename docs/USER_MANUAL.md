@@ -1,3 +1,5 @@
+![MY HAM DASH User Manual cover](screenshots/cover.png)
+
 # MY HAM DASH User Manual
 
 2026-12-23 · James Campbell, N4YMY
