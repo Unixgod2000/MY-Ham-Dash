@@ -2,7 +2,7 @@
 # Settings live in secrets.py on the CIRCUITPY drive, or on the web page
 # at http://<board-ip>:8080 (saving reboots the board).
 # Libraries needed in lib/: adafruit_ntp, adafruit_display_text, adafruit_requests,
-# adafruit_bitmap_font. Fonts: /fonts/MatrixLight6.bdf, /fonts/Spleen8x16.bdf. Land mask: /land.py.
+# adafruit_bitmap_font. Fonts: /fonts/MatrixLight6.bdf, /fonts/sansbold16.bdf, /fonts/sansbold13.bdf. Land mask: /land.py.
 
 import time
 import board
@@ -434,11 +434,11 @@ SPRAY = [0xFF2D95, 0x00E5FF, 0xAAE600, 0x39AA14, 0xFF6A00, 0xB026FF]
 DARK_SPRAY = [0x9A0040, 0x006B7A, 0x7A6A00, 0x207A18, 0x7A3A00, 0x5A1A8A]
 
 
-# Splash font: Spleen 8x16 at scale 1 (smoother than the 6x12 font scaled up).
+# Splash and large-value font: bitmap sizes 16 and 13 px (largest first; the picker chooses the largest that fits).
 def load_splash_fonts():
     # Largest first. Each entry is (font, cap height in pixels).
     fonts = []
-    for path in ("/fonts/Spleen8x16.bdf",):
+    for path in ("/fonts/sansbold16.bdf", "/fonts/sansbold13.bdf"):
         try:
             f = bitmap_font.load_font(path)
             fonts.append((f, f.get_glyph(ord("H")).height))

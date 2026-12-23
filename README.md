@@ -117,10 +117,10 @@ Everything below is set on the web page. Values in the examples are placeholders
 
 ## Fonts and credits
 
-- `fonts/Spleen8x16.bdf`: Spleen by Frederic Cambus, BSD 2-Clause license. Used for the splash text and larger headings.
 - `fonts/MatrixLight6.bdf`: from Matrix-Fonts by Trip5 (Conventional Chaos), CC-BY. The "4" glyph has been modified from the original.
-- Land map: derived from a Wikipedia world map and pixelized for this project. Check the license of the source image and credit it as its license requires.
+- `fonts/sansbold16.bdf` and `fonts/sansbold13.bdf`: bitmap renderings of Liberation Sans Bold by Red Hat, Inc. (Arial-compatible metrics). Liberation fonts are licensed under GPL-2 with a font exception. This repository's source is available under GPL-3.0, as the font license requires for physical products.
 - Data sources: hamqsl.com (solar and band data), NOAA Space Weather Prediction Center (Kp index), wheretheiss.at (ISS position), N2YO (ISS passes), and the US National Weather Service API (forecast and alerts).
+- Land map: derived from a Wikipedia world map and pixelized for this project. Check the license of the source image and credit it as its license requires.
 
 ## License
 
