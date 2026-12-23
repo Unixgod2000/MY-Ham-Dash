@@ -250,4 +250,4 @@ The links are the services' public pages. Check them if a screen shows no data f
 
 ## Land map credit
 
-The Earth screen's land map is a pixelized derivative of a map from Wikipedia. The pixel data in land.py was made for this project.
+The Earth screen's land map is made from Natural Earth 1:110m Land, a public domain dataset from naturalearthdata.com. The data was rasterized to the 64×32 grid in land.py for this project. The Earth screen's region colors and polar ice areas were set by hand for this project.

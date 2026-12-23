@@ -120,7 +120,7 @@ Everything below is set on the web page. Values in the examples are placeholders
 - `fonts/MatrixLight6.bdf`: from Matrix-Fonts by Trip5 (Conventional Chaos), CC-BY. The "4" glyph has been modified from the original.
 - `fonts/robotobold16.bdf` and `fonts/robotobold13.bdf`: bitmap renderings of Roboto Bold by Google (The Roboto Project Authors), licensed under the SIL Open Font License 1.1. The license text is in `fonts/OFL-Roboto.txt`.
 - Data sources: hamqsl.com (solar and band data), NOAA Space Weather Prediction Center (Kp index), wheretheiss.at (ISS position), N2YO (ISS passes), and the US National Weather Service API (forecast and alerts).
-- Land map: derived from a Wikipedia world map and pixelized for this project. Check the license of the source image and credit it as its license requires.
+- Land map: Natural Earth 1:110m Land (public domain, naturalearthdata.com), rasterized to the 64×32 grid for this project. Polar ice cells and the north ice area are hand-set.
 
 ## License
 
