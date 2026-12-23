@@ -26,6 +26,10 @@ The full manual, with every setting and screen, is in [docs/USER_MANUAL.md](docs
 2. Copy `code.py`, `webcfg.py`, `land.py`, the `fonts` folder, and `settings.toml` to the CIRCUITPY drive.
 3. Optional: copy `secrets.example.py` to `secrets.py` and fill in the values. Otherwise the board starts without Wi-Fi and shows the setup screen. Edit `secrets.py` on the drive and reset the board.
 
+## Photo screen (experimental)
+
+The photo screen is experimental. To use a picture, run `tools/make_photo.py` on your PC and upload the resulting `photo.bin`. The manual explains the steps.
+
 ## Updating
 
 See the Updating the software section of [docs/USER_MANUAL.md](docs/USER_MANUAL.md). It explains how to copy new code to the board without losing your settings.

@@ -30,7 +30,9 @@ The settings page is reachable only from devices on the same Wi-Fi network.
 
 If the save fails, the page shows a message in amber at the top and nothing is changed. The messages are explained in the troubleshooting section.
 
-### Photo
+### Photo (experimental)
+
+The photo screen is experimental. The settings page section below and the steps in [Photo screen (experimental)](#photo-screen-experimental) both work, but the feature may change in a later version.
 
 The photo section at the bottom of the settings page replaces the picture shown after the splash screen. It works apart from the Save and restart button.
 
@@ -176,6 +178,28 @@ Use the rules or calendar published by the contest sponsor. Enter a recurring co
 - **PC mode.** Tick "Leave drive for PC editing on next boot" to let the board's storage appear on a PC after the next restart. While PC mode is on, the web page cannot save. To return to web mode, delete the file named PCMODE from the board's drive on the PC, then reset the board.
 - Anyone who knows the current web password can change the settings, so keep it private.
 
+## Photo screen (experimental)
+
+The photo screen shows one picture, drawn at 64 by 32 pixels with up to 256 colors. It appears after the splash screen when the Photo screen is ticked. Its time on screen is the Photo seconds value. If no photo is on the board, the screen shows NO PHOTO.
+
+To put a photo on the board through the CircuitPython interface:
+
+1. On your PC, install Python 3 and the Pillow library (`pip install pillow`).
+2. In the repository's `tools` folder, run the converter on your picture:
+
+   ```
+   python3 make_photo.py yourpicture.jpg
+   ```
+
+   This writes `photo.bin`. Add `--grayscale` for a cleaner image on LEDs, and `--gamma 1.4` (the default) to darken the midtones. Use a higher value for darker midtones.
+3. Open the board's CircuitPython interface in a browser at `http://ADDRESS/`, with no port number. Sign in with the CircuitPython web password.
+4. Upload `photo.bin` to the top level of the board's drive, in the same place as `code.py`. An existing `photo.bin` is replaced.
+5. Saving the file restarts the board. The photo appears the next time the Photo screen runs.
+
+To remove the photo, delete `photo.bin` in the same interface. The screen then shows NO PHOTO. You can also untick the Photo screen on the settings page.
+
+The settings page has its own Photo section. It converts a picture in the browser and uploads it without a restart. It is the same feature and is also experimental.
+
 ## Updating the software
 
 Updates come from the project's GitHub repository: https://github.com/Unixgod2000/MY-Ham-Dash
@@ -188,7 +212,7 @@ Updates come from the project's GitHub repository: https://github.com/Unixgod200
 6. Saving a file restarts the board automatically. You can also restart it by unplugging the power and plugging it in again.
 7. Check the startup screen, then open the settings page. If an update adds a setting, fill it in and save.
 
-You can also copy the same files to the board's CIRCUITPY drive on a PC with a USB cable.
+Use the CircuitPython interface for file changes. In this build, the drive that appears on a PC is not available for uploads, so the copy-to-PC method is not an option.
 
 ## Troubleshooting
 
