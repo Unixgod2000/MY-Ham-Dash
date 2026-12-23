@@ -122,9 +122,10 @@ The pictures below are simulated from the firmware with sample station data. The
 | ![Startup](screenshots/startup.png) Startup | ![Splash](screenshots/splash.png) Splash | ![Clock](screenshots/clock.png) Clock |
 | ![Solar](screenshots/solar.png) Solar | ![Bands](screenshots/bands.png) Bands | ![DX spots](screenshots/dxspots.png) DX spots |
 | ![Earth](screenshots/earth.png) Earth | ![Sun](screenshots/sun.png) Sun | ![Moon](screenshots/moon.png) Moon |
-| ![World clock](screenshots/zones.png) World clock | ![Contest](screenshots/contest.png) Contest | ![Weather](screenshots/weather.png) Weather |
-| ![Weather alert](screenshots/wxalert.png) Weather alert | ![Nets](screenshots/nets.png) Nets | ![Aurora](screenshots/aurora.png) Aurora |
-| ![ISS pass](screenshots/iss.png) ISS pass | ![Meteor](screenshots/meteor.png) Meteor | |
+| ![World clock](screenshots/zones.png) World clock, analog | ![World clock digital](screenshots/zones_digital.png) World clock, digital | ![Contest](screenshots/contest.png) Contest |
+| ![Weather](screenshots/weather.png) Weather | ![Weather alert](screenshots/wxalert.png) Weather alert | ![Nets](screenshots/nets.png) Nets |
+| ![Aurora](screenshots/aurora.png) Aurora | ![ISS pass](screenshots/iss.png) ISS pass, upcoming | ![ISS pass in progress](screenshots/iss_now.png) ISS pass, in progress |
+| ![Meteor](screenshots/meteor.png) Meteor | | |
 
 ## Getting the data
 
