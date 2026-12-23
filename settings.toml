@@ -1,0 +1,2 @@
+# CircuitPython web workflow password (default). Change it before the board is on a shared network.
+CIRCUITPY_WEB_API_PASSWORD = "hamdash1"
