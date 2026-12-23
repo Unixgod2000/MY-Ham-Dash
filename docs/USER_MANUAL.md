@@ -214,6 +214,8 @@ Updates come from the project's GitHub repository: https://github.com/Unixgod200
 
 Use the CircuitPython interface for file changes. In this build, the drive that appears on a PC is not available for uploads, so the copy-to-PC method is not an option.
 
+Check the GitHub repository for updates from time to time, including security patches. Updates are announced on the repository page. Apply them as described above.
+
 ## Troubleshooting
 
 | Symptom | Likely cause | What to do |
